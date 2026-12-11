@@ -10070,7 +10070,7 @@
         "tags": "AI MCP Python Solaris",
         "articleId": 2026120101,
         "summary": {
-            "ja": "この記事は、Houdiniと生成AIで100点の静止画を作り、初稿をそろえる速さと、作品として仕上げるまでの手間を制作ログから振り返ります。似た構図が続いた例や、MantraからSolarisへ移すと暗部や発光の見え方が変わった例を比較。どこを自動化し、どの段階で人が採用や手直しを判断したかをたどれます。",
+            "ja": "この記事では、Houdiniと生成AIで100点の静止画を制作したログをもとに、初稿をそろえる速さと、作品として仕上げるまでの手間を振り返ります。似た構図が続いた例や、MantraからSolarisへ移すと暗部や発光の見え方が変わった例を比較。どこを自動化し、どの段階で人が採用や手直しを判断したかをたどれます。",
             "en": "The author looks back on making 100 still images with Houdini and generative AI. Production logs and comparisons of successive renders show why quick first drafts still needed art direction. Recurring compositions and changes to shadows and emission during a Mantra-to-Solaris migration illustrate where human review mattered."
         }
     },
@@ -10092,7 +10092,7 @@
         "tags": "SOP Texture FBX",
         "articleId": 2026120102,
         "summary": {
-            "ja": "この記事は、衣装の発光部など、テクスチャでは区別できてもポリゴンの境目がない部分を取り出す手順を紹介します。必要な範囲だけを残して細分化し、Attribute from Mapで色を頂点に転写。狙った色を基準にモデルを切り出し、ゲームエンジンへ渡せるFBXに整えます。パーティクルの発生面などに流用したい場合にも参考になります。",
+            "ja": "この記事では、衣装の発光部など、テクスチャでは区別できてもポリゴンの境目がない部分を取り出す手順を紹介します。必要な範囲だけを残して細分化し、Attribute from Mapで色を頂点に転写。狙った色を基準にモデルを切り出し、ゲームエンジンへ渡せるFBXに整えます。パーティクルの発生面などに流用したい場合にも参考になります。",
             "en": "This guide isolates geometry when a feature, such as a glowing costume detail, exists only in the texture. The mesh is trimmed and subdivided before Attribute from Map transfers the colors. The selected region is prepared for FBX export and can also serve as a particle emitter."
         }
     },
@@ -10114,7 +10114,7 @@
         "tags": "SOP COP APEX VEX",
         "articleId": 2026120201,
         "summary": {
-            "ja": "この記事は、固定したUVを持つ素体から、まつ毛、瞳、髪、獣耳や尻尾を組み立てるキャラクター制作の記録です。目や口の位置から顔の骨を作り、瞳の模様はCOPで、髪の生える範囲や向きはSOPで制御します。うまくいかなかった衣服の例も交え、APEXで動きを付けた後に形や見え方を調整する流れを紹介します。",
+            "ja": "この記事では、固定したUVを持つ素体から、まつ毛、瞳、髪、獣耳や尻尾を組み立てる過程をたどります。目や口の位置から顔の骨を作り、瞳の模様はCOPで、髪の生える範囲や向きはSOPで制御します。うまくいかなかった衣服の例も交え、APEXで動きを付けた後に形や見え方を調整する流れを紹介します。",
             "en": "Using a base mesh with fixed UVs, the author builds eyelashes, irises, hair, animal ears and a tail. Eye and mouth landmarks drive facial bones, COPs generate iris patterns, and SOPs control hair placement. A less successful clothing experiment illustrates the limits of the approach."
         }
     },
@@ -10137,7 +10137,7 @@
         "tags": "Karma Solaris AOV",
         "articleId": 2026120202,
         "summary": {
-            "ja": "この記事は、Houdini 22で追加されたGlobal AOV Materialを使い、Karmaでシーン共通の出力を用意する手順を解説します。Karma Render SettingsからMaterial Libraryを生成し、用意されたサブネットに必要なKarma AOV VOPを接続。最後にExtra Render Varsへ対応するソースを指定するまでを、設定画面に沿って追えます。",
+            "ja": "この記事では、Houdini 22で追加されたGlobal AOV Materialを使い、Karmaでシーン共通の出力を用意する手順を解説します。Karma Render SettingsからMaterial Libraryを生成し、用意されたサブネットに必要なKarma AOV VOPを接続。最後にExtra Render Varsへ対応するソースを指定するまでを、設定画面に沿って追えます。",
             "en": "In Houdini 22, Karma Render Settings can create the Material Library for a global AOV shader. The walkthrough connects Karma AOV VOPs inside the generated subnet and selects their sources under Extra Render Vars to produce the desired outputs."
         }
     },
@@ -10160,7 +10160,7 @@
         "tags": "SOP Effect Animation",
         "articleId": 2026120301,
         "summary": {
-            "ja": "この記事は、計算時間やメモリに制約のある環境で、アニメーション用の炎をSOPで作った記録です。作者が数年かけてまとめた「SOP炎」のネットワークとテスト映像を通して、炎の形・大きさ・色、点火から消火までを絵として制御する狙いを紹介します。衝突や外力は扱わないなど、この方法が向く表現の範囲も明記しています。",
+            "ja": "この記事では、計算時間やメモリに制約のある環境で、アニメーション用の炎をSOPで作る方法を解説します。作者が数年かけてまとめた「SOP炎」のネットワークとテスト映像を通して、炎の形・大きさ・色、点火から消火までを絵として制御する狙いを紹介します。衝突や外力は扱わないなど、この方法が向く表現の範囲も明記しています。",
             "en": "The author presents a SOP flame asset developed for animated films under tight computing and memory limits. A network overview and test footage illustrate the intended controls for shape, size, color, ignition and extinction. The discussion also identifies limits such as the absence of collisions and external forces."
         }
     },
@@ -10182,7 +10182,7 @@
         "tags": "Solaris Karma USD Lighting",
         "articleId": 2026120302,
         "summary": {
-            "ja": "この記事は、Solarisでキャラクターと地面に別々のライトを当てる設定を、Light LinkerとEdit Propertiesの2通りで説明します。どちらもUSDのコレクションを編集する仕組みで、親だけを指定するか子のパーツまで含めるかはExpansion Ruleで変わります。特定の目だけを照らす例を通じて、照明対象と影の対象を別々に扱う点も確認できます。",
+            "ja": "この記事では、Solarisでキャラクターと地面に別々のライトを当てる設定を、Light LinkerとEdit Propertiesの2通りで説明します。どちらもUSDのコレクションを編集する仕組みで、親だけを指定するか子のパーツまで含めるかはExpansion Ruleで変わります。特定の目だけを照らす例を通じて、照明対象と影の対象を別々に扱う点も確認できます。",
             "en": "A character and ground plane demonstrate light linking through Light Linker and Edit Properties in Solaris. Both edit USD collections. Examples show how Expansion Rule changes descendant membership, how to target just the eyes, and why shadow linking is configured separately."
         }
     },
@@ -10204,7 +10204,7 @@
         "tags": "COP OpenCL VDB",
         "articleId": 2026120401,
         "summary": {
-            "ja": "この記事は、HoudiniのCOPでOpenCLを書き始めるときに使える短い実例集です。パラメーターやランプの追加から始め、画像座標を使った回転、乱数、VDBの参照へと進みます。後半ではジオメトリの最近接点を探し、ポリゴン上の位置で属性を補間する方法を取り上げ、VEXの関数と結果が異なる箇所にも触れています。",
+            "ja": "この記事では、HoudiniのCOPでOpenCLを書き始めるときに使える短いコード例を紹介します。パラメーターやランプの追加から始め、画像座標を使った回転、乱数、VDBの参照へと進みます。後半ではジオメトリの最近接点を探し、ポリゴン上の位置で属性を補間する方法を取り上げ、VEXの関数と結果が異なる箇所にも触れています。",
             "en": "Short Copernicus examples cover exposing OpenCL parameters and ramps, rotating image coordinates and reading VDBs. Further examples query nearby geometry points and interpolate attributes on polygon surfaces, including a note on how the returned values differ from VEX."
         }
     },
@@ -10226,7 +10226,7 @@
         "tags": "UI Workflow",
         "articleId": 2026120402,
         "summary": {
-            "ja": "この記事は、Houdini 22の新しいUIで、式の入ったパラメーターやノードをひと目で見分けやすくする設定例を紹介します。Color Themeで全体の配色を選んだ後、Parameter Backgroundsで状態ごとの背景の強さを調整。UIの拡大率やネットワークの背景も含め、長時間作業する画面を自分の見やすさに合わせる手順をたどれます。",
+            "ja": "この記事では、Houdini 22の新しいUIで、式の入ったパラメーターやノードをひと目で見分けやすくする設定例を紹介します。Color Themeで全体の配色を選んだ後、Parameter Backgroundsで状態ごとの背景の強さを調整。UIの拡大率やネットワークの背景も含め、長時間作業する画面を自分の見やすさに合わせる手順をたどれます。",
             "en": "The author adjusts Houdini 22’s interface to make expressions and node networks easier to read. Color Theme sets the overall palette, Parameter Backgrounds controls the visibility of field states, and UI scaling and network background choices round out the setup."
         }
     },
@@ -10248,7 +10248,7 @@
         "tags": "MaterialX Python Displacement",
         "articleId": 2026120501,
         "summary": {
-            "ja": "この記事は、AMD MaterialX Libraryを編集可能なHoudiniのシェーダーに変換するツールに、ディスプレイスメントを加えた記録です。素材名が配布元と一致しない問題を、AMD側の説明にあるPoly Havenへのリンクで解決。対象169素材のうち166件で高さマップを取得し、ノーマルマップだけの場合との見え方の違いと導入手順を紹介します。",
+            "ja": "この記事では、AMD MaterialX Libraryを編集可能なHoudiniのシェーダーに変換するツールが、ディスプレイスメントにも対応するまでの過程を紹介します。素材名が配布元と一致しない問題を、AMD側の説明にあるPoly Havenへのリンクで解決。対象169素材のうち166件で高さマップを取得し、ノーマルマップだけの場合との見え方の違いと導入手順を紹介します。",
             "en": "An update to a Houdini MaterialX conversion tool adds displacement to materials derived from Poly Haven. Following links in AMD’s metadata resolved naming mismatches and located height maps for 166 of 169 materials. The author compares the result with normal mapping and explains how to install the update."
         }
     },
@@ -10271,7 +10271,7 @@
         "tags": "VEX SOP NDC",
         "articleId": 2026120502,
         "summary": {
-            "ja": "この記事は、カメラに近い部位が大きく見えすぎるとき、モデルの奥行きを残してパースを弱める方法を解説します。元の形とカメラ方向につぶした形をNDC空間に変換し、補正した画面上のXYと元のZから頂点位置を再構成します。Wrangleで両者をブレンドするため、厚みを保ちながらショットに合わせて補正量を調整できます。",
+            "ja": "この記事では、カメラに近い部位が大きく見えすぎるとき、モデルの奥行きを残してパースを弱める方法を解説します。元の形とカメラ方向につぶした形をNDC空間に変換し、補正した画面上のXYと元のZから頂点位置を再構成します。Wrangleで両者をブレンドするため、厚みを保ちながらショットに合わせて補正量を調整できます。",
             "en": "To soften exaggerated perspective, the author transforms the original mesh and a flattened reference into NDC. Corrected screen-space XY coordinates are combined with the original depth, then blended in a Wrangle so the artist can tune the effect for the shot."
         }
     },
@@ -10294,7 +10294,7 @@
         "tags": "SOP VEX OpenCL COP VDB",
         "articleId": 2026120601,
         "summary": {
-            "ja": "この記事は、SDFにブラシを重ねるたびに処理が重くなる理由を、各ボクセルからメッシュの最近接面を探す負荷に着目して解説します。面番号と補間ウェイトを事前に保存するSOP版、UVを保存してPaint 3Dの結果を読むCOP版を比較。計測ではSOPのベイク後にVEXがOpenCLを上回った例も示し、再ベイクが必要な変更やUVの継ぎ目の影響を整理しています。",
+            "ja": "この記事では、SDFにブラシを重ねるたびに処理が重くなる理由を、各ボクセルからメッシュの最近接面を探す負荷に着目して解説します。面番号と補間ウェイトを事前に保存するSOP版、UVを保存してPaint 3Dの結果を読むCOP版を比較。計測ではSOPのベイク後にVEXがOpenCLを上回った例も示し、再ベイクが必要な変更やUVの継ぎ目の影響を整理しています。",
             "en": "The article traces slow SDF painting to repeated nearest-surface queries. It compares baking face indices and weights in SOPs with baking UVs and sampling Paint 3D in COPs. Timings include a case where baked VEX beat OpenCL, alongside guidance on rebaking and UV seams."
         }
     },
@@ -10317,7 +10317,7 @@
         "tags": "HScript VEX Workflow",
         "articleId": 2026120602,
         "summary": {
-            "ja": "この記事は、ノードやツールを組むときに手間を減らす小技を集めています。HScriptの式で入力ノードを番号で参照する書き方、連番付きのパラメーター名からMultiparmの参照先を切り替える方法を例示します。ほかにも、VEXでベクトル成分を並べ替える記法、非数を使ったエラー処理の確認、公式ヘルプの日英を切り替える仕掛けが載っています。",
+            "ja": "この記事では、ノードやツールを組むときの手間を減らす小技を取り上げます。HScriptの式で入力ノードを番号で参照する書き方、連番付きのパラメーター名からMultiparmの参照先を切り替える方法を例示します。ほかにも、VEXでベクトル成分を並べ替える記法、非数を使ったエラー処理の確認、公式ヘルプの日英を切り替える仕掛けが載っています。",
             "en": "A collection of small Houdini techniques covers shorter HScript input references and selecting multiparm entries from numbered parameter names. It also demonstrates VEX vector swizzles, generating NaN to test error handling, and a bookmarklet for switching help languages."
         }
     },
@@ -10340,7 +10340,7 @@
         "tags": "SOP APEX Rigging Math",
         "articleId": 2026120701,
         "summary": {
-            "ja": "この記事は、メッシュの辺に沿わずに引いたカーブで、表面の細部を保ちながら形を動かすカーブネットリグを解説します。カーブとメッシュの対応を準備し、ラプラシアン行列を組み立て、Linear Solver SOPで変形を求める過程を順に追えます。事前計算とリグを動かす際の計算を分け、最後にAPEXで操作できる形へまとめています。",
+            "ja": "この記事では、メッシュの辺に沿わずに引いたカーブで、表面の細部を保ちながら形を動かすカーブネットリグを解説します。カーブとメッシュの対応を準備し、ラプラシアン行列を組み立て、Linear Solver SOPで変形を求める過程を順に追えます。事前計算とリグを動かす際の計算を分け、最後にAPEXで操作できる形へまとめています。",
             "en": "A Pixar-style curve net drives detailed mesh deformation from curves independent of the mesh edges. The author develops the correspondence and Laplacian system, solves it with Linear Solver SOP, and separates precomputation from runtime work before assembling an APEX rig."
         }
     },
@@ -10362,7 +10362,7 @@
         "tags": "Pyro Karma Solaris VDB",
         "articleId": 2026120702,
         "summary": {
-            "ja": "この記事は、SideFXの作例「Ground Explosion」のシミュレーションを生かし、Mantra向けの爆発をKarma XPUで描き直す手順を紹介します。爆発本体と火の軌跡を別々のVDBに保存し、Solarisで読み込んでKarma Pyro Shaderへ設定を移します。元のSecondary Fireに相当する光り方を再現し、Mantra版と炎の明るさやディテールを比較しています。",
+            "ja": "この記事では、SideFXの作例「Ground Explosion」のシミュレーションを生かし、Mantra向けの爆発をKarma XPUで描き直す手順を紹介します。爆発本体と火の軌跡を別々のVDBに保存し、Solarisで読み込んでKarma Pyro Shaderへ設定を移します。元のSecondary Fireに相当する光り方を再現し、Mantra版と炎の明るさやディテールを比較しています。",
             "en": "This conversion keeps the Ground Explosion simulation and rebuilds its Mantra shading in Solaris for Karma XPU. Separate VDBs for the main blast and trails allow the author to recreate the secondary fire effect and compare flame brightness and detail with the original."
         }
     },
@@ -10384,7 +10384,7 @@
         "tags": "SOP Vellum Simulation",
         "articleId": 2026120801,
         "summary": {
-            "ja": "この記事は、キャラクターの服を留めたいとき、Vellumのどの入力と拘束を使うかを実例で説明します。Pin to Targetが追うのは布側の目標位置で、キャラクターに直接留める用途にはAttach to Geometryを使います。さらに布同士を結ぶStitch・Glue・Weldの違いを整理し、多数の衣装パーツを属性で分ける自作ツールも紹介します。",
+            "ja": "この記事では、キャラクターの服を留めたいとき、Vellumのどの入力と拘束を使うかを実例で説明します。Pin to Targetが追うのは布側の目標位置で、キャラクターに直接留める用途にはAttach to Geometryを使います。さらに布同士を結ぶStitch・Glue・Weldの違いを整理し、多数の衣装パーツを属性で分ける自作ツールも紹介します。",
             "en": "A clothing example clarifies what the three Vellum Solver inputs do. Pin to Target follows target positions on the cloth, while Attach to Geometry can attach it to the character. The article also distinguishes Stitch, Glue and Weld and presents a tool for splitting garment pieces by attribute."
         }
     },
@@ -10406,7 +10406,7 @@
         "tags": "Pipeline Workflow Windows",
         "articleId": 2026120802,
         "summary": {
-            "ja": "この記事は、WindowsのランチャーからHoudiniを起動し、プロジェクトやショットに応じた作業環境をそろえる入門です。バッチから環境変数を渡し、共通アセットとショット別の保存先を使い分ける例を紹介します。環境変数の読み込み順、シェルフやメニューをpackagesで追加する役割分担も、公開された簡易ランチャーを使って確かめられます。",
+            "ja": "この記事では、WindowsのランチャーからHoudiniを起動し、プロジェクトやショットに応じた作業環境をそろえる方法を基礎から解説します。バッチから環境変数を渡し、共通アセットとショット別の保存先を使い分ける例を紹介します。環境変数の読み込み順、シェルフやメニューをpackagesで追加する役割分担も、公開された簡易ランチャーを使って確かめられます。",
             "en": "A Windows launcher sets up project and shot variables before starting Houdini. Examples separate shared assets from shot-specific paths and show how environment loading order and packages affect shelves and menus. A sample launcher is available to try."
         }
     },
@@ -10429,7 +10429,7 @@
         "tags": "SOP COP LOP Copernicus",
         "articleId": 2026120901,
         "summary": {
-            "ja": "この記事は、SOPに慣れた人がCOPやLOPで同じ作業をしたいときに引ける、10組のノード対応表です。別の出力を参照するObject MergeとFetch、不要な要素を除くBlastとPrune、ポイントに配置するCopy to PointsとStamp Pointsなどを比較します。ノード名を探すときだけでなく、複数データの束ね方や処理の繰り返し方を読み替えるときにも使えます。",
+            "ja": "この記事では、SOPに慣れた人がCOPやLOPでも同じ作業をできるよう、役割の似たノードを10組紹介します。別の出力を参照するObject MergeとFetch、不要な要素を除くBlastとPrune、ポイントに配置するCopy to PointsとStamp Pointsなどを比較します。ノード名を探すときだけでなく、複数データの束ね方や処理の繰り返し方を読み替えるときにも使えます。",
             "en": "Ten task-based comparisons help SOP users navigate COPs and LOPs. Examples pair Object Merge with Fetch, Blast with Prune, and Copy to Points with Stamp Points. The guide also covers packaging data, painting values and reusing blocks of a network."
         }
     },
@@ -10451,7 +10451,7 @@
         "tags": "VEX Education Fabrication",
         "articleId": 2026121001,
         "summary": {
-            "ja": "この記事は、Houdiniが初めての学生と、敷き詰めると模様がつながる陶芸タイルを作ったワークショップの記録です。Claudeに模様のロジックを作らせ、タイルを36枚並べた画面で繰り返し方を確かめ、葉脈が隣の辺へ続くよう条件を練り直します。デジタル上の模様が焼き物にどう現れるか、型抜きや釉薬の厚さを試した過程も紹介します。",
+            "ja": "この記事では、Houdiniが初めての学生と、敷き詰めると模様がつながる陶芸タイルを作ったワークショップを振り返ります。Claudeに模様のロジックを作らせ、タイルを36枚並べた画面で繰り返し方を確かめ、葉脈が隣の辺へ続くよう条件を練り直します。デジタル上の模様が焼き物にどう現れるか、型抜きや釉薬の厚さを試した過程も紹介します。",
             "en": "A workshop for first-time Houdini users uses Claude-generated pattern logic to design ceramic tiles. A virtual wall of 36 tiles reveals repetition and disconnected veins, prompting revisions. Physical tests then show how mold release and glaze thickness affect the fired pattern."
         }
     },
@@ -10473,7 +10473,7 @@
         "tags": "COP Copernicus Texture",
         "articleId": 2026121101,
         "summary": {
-            "ja": "この記事は、CopernicusのKnitとカーブ系ノードで、手編みのレースに見えるテクスチャを組み立てる制作例です。Knitで編み目の部品を作り、Layer from CurvesのUVに沿って模様を配置。パーツを交互に重ね、最後にノイズでわずかにゆがめて均一さを崩します。仕上げた模様をVellumで変形させた布に貼った結果まで確認できます。",
+            "ja": "この記事では、CopernicusのKnitとカーブ系ノードを使って、手編みのレースに見えるテクスチャを組み立てる手順を紹介します。Knitで編み目の部品を作り、Layer from CurvesのUVに沿って模様を配置。パーツを交互に重ね、最後にノイズでわずかにゆがめて均一さを崩します。仕上げた模様をVellumで変形させた布に貼った結果まで確認できます。",
             "en": "Knit and curve nodes in Copernicus produce a lace texture from small stitch motifs. The author arranges motifs along curve UVs, alternates the layers, and adds noise-driven distortion for a softer handmade appearance. A Vellum-draped piece of cloth shows the finished texture."
         }
     }
