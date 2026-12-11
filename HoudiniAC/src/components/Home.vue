@@ -88,6 +88,7 @@
     <template v-slot:item.articleId="{ item }">
       <div>
         <span class="creationDate">{{ item.creationDate }}</span>
+        <a v-if="item.calendarUrl" :href="item.calendarUrl" class="ml-2" target="_blank" rel="noopener noreferrer">{{ item.categories }}</a>
 
         <div class="titlediv">
           <a v-if="item.articleUrl!=''" :href="item.articleUrl" target="_blank" class="title" rel="noopener noreferrer">{{item.title[locale]}}</a>
@@ -118,7 +119,7 @@
             <v-img v-if="locale=='en'" :src="'icon/'+item.author.icon"></v-img>
             <v-img v-else :src="'../icon/'+item.author.icon"></v-img>
           </v-avatar>
-          <span class="authorname" @click="() => handleAuthorClick(item.author.name)">{{ item.author.name }}</span>
+          <span class="authorname" :title="item.author.displayName" @click="() => handleAuthorClick(item.author.name)">{{ item.author.name }}</span>
 
           <span>
             <a v-if="item.author.twitterUrl!=''" :href="item.author.twitterUrl" target="_blank" class="authorname" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 16 16"><path fill="currentColor" d="M9.294 6.928L14.357 1h-1.2L8.762 6.147L5.25 1H1.2l5.31 7.784L1.2 15h1.2l4.642-5.436L10.751 15h4.05L9.294 6.928ZM7.651 8.852l-.538-.775L2.832 1.91h1.843l3.454 4.977l.538.775l4.491 6.47h-1.843l-3.664-5.28Z"/></svg></a>
@@ -154,6 +155,7 @@
       <div>
         <div class="my-2">
         <span class="creationDate">{{ item.creationDate }}</span>
+        <a v-if="item.calendarUrl" :href="item.calendarUrl" class="ml-2" target="_blank" rel="noopener noreferrer">{{ item.categories }}</a>
 
 
       </div>
@@ -170,7 +172,7 @@
           <v-img v-else="locale=='en'" :src="'../icon/'+item.author.icon"></v-img>
         </v-avatar>
 
-        <span class="authorname" style="margin-right:16px;" @click="() => handleAuthorClick(item.author.name)">{{ item.author.name }}</span>
+        <span class="authorname" style="margin-right:16px;" :title="item.author.displayName" @click="() => handleAuthorClick(item.author.name)">{{ item.author.name }}</span>
 
         <span>
           <a v-if="item.author.twitterUrl!=''" :href="item.author.twitterUrl" target="_blank" class="authorname mx-2" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 16 16"><path fill="currentColor" d="M9.294 6.928L14.357 1h-1.2L8.762 6.147L5.25 1H1.2l5.31 7.784L1.2 15h1.2l4.642-5.436L10.751 15h4.05L9.294 6.928ZM7.651 8.852l-.538-.775L2.832 1.91h1.843l3.454 4.977l.538.775l4.491 6.47h-1.843l-3.664-5.28Z"/></svg></a>

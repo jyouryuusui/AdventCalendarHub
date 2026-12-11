@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "serve": "vite preview",
+    "preview:local": "vite build --outDir dist && vite preview --outDir dist --host 127.0.0.1 --port 4173 --strictPort",
     "build": "vite build && node post-build.js",
     "lint": "vue-cli-service lint",
     "dev": "vite"

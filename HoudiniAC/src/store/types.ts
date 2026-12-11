@@ -3,6 +3,7 @@ export interface Article {
     summary: { [key: string]: string };
     author: { [key: string]: string };
     categories: string;
+    calendarUrl?: string;
     tags: string;
     date: string;
 

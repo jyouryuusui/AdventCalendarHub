@@ -24,7 +24,7 @@
     const pathAfterBase = location.pathname.split(basePath)[1] || '';
 
     // sessionStorageにリダイレクト先のパスを保存
-    sessionStorage.redirect = '/' + pathAfterBase;
+    sessionStorage.redirect = '/' + pathAfterBase + location.search + location.hash;
 
     // ルートURL（ベースURL）にリダイレクト
     location.href = location.origin + basePath + 'index.html';
