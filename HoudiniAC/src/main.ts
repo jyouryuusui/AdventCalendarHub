@@ -9,11 +9,6 @@ import i18n from './i18n';
 import VCalendar from 'v-calendar';
 
 
-import {initializeApp} from 'firebase/app';
-//import {getAnalytics} from "firebase/analytics";
-
-import firebaseConfig from './firebaseConfig';
-
 loadFonts()
 
 const app = createApp(App)
@@ -38,9 +33,6 @@ router.beforeEach((to, from, next) => {
   i18n.global.locale.value = language;
   next();
 });
-
-const firebaseApp = initializeApp(firebaseConfig);
-//const analytics = getAnalytics(firebaseApp);
 
 app
   .use(store)
