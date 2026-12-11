@@ -43,6 +43,9 @@
       </v-list-item>
 
       <!-- AdventCalendarLog -->
+      <v-list-item @click="navigateToOption('2026')">
+        <v-list-item-title>2026</v-list-item-title>
+      </v-list-item>
       <v-list-item @click="navigateToOption('2025')">
         <v-list-item-title>2025</v-list-item-title>
       </v-list-item>

@@ -4,6 +4,10 @@ import About from '../components/About.vue';
 import Calendar from '../components/Calendar.vue';
 import store from '../store';  // Vuex ストアをインポート
 
+const calendarPage = __ENABLE_SUBMISSIONS__
+  ? () => import('../components/CalendarWithSubmissions.vue')
+  : Calendar;
+
 const baseRoutes: Array<RouteRecordRaw> = [
   {
     path: '/',
@@ -19,7 +23,7 @@ const baseRoutes: Array<RouteRecordRaw> = [
   },
   {
     path: '/calendar',
-    component: Calendar
+    component: calendarPage
   }
 ]
 
