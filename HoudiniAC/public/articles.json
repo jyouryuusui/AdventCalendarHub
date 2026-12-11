@@ -10067,7 +10067,6 @@
         },
         "articleUrl": "https://qiita.com/jyouryuusui/items/8f9cb0b9253e40f88e40",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "AI MCP Python Solaris",
         "articleId": 2026120101,
         "summary": {
@@ -10090,7 +10089,6 @@
         },
         "articleUrl": "https://qiita.com/median_ky/items/965903c8b8fab11d2f0d",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "SOP Texture FBX",
         "articleId": 2026120102,
         "summary": {
@@ -10113,7 +10111,6 @@
         },
         "articleUrl": "https://qiita.com/makeinufilm/items/3ddcb8e6ac5c950636a4",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "SOP COP APEX VEX",
         "articleId": 2026120201,
         "summary": {
@@ -10137,7 +10134,6 @@
         },
         "articleUrl": "https://qiita.com/kit2cuz/items/00399c49f80aa82d1d98",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "Karma Solaris AOV",
         "articleId": 2026120202,
         "summary": {
@@ -10161,7 +10157,6 @@
         },
         "articleUrl": "https://note.com/pontayamazato/n/n298c385c4929",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "SOP Effect Animation",
         "articleId": 2026120301,
         "summary": {
@@ -10184,7 +10179,6 @@
         },
         "articleUrl": "https://qiita.com/hajimeCG/items/52eb71ada13cc5fe5af4",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "Solaris Karma USD Lighting",
         "articleId": 2026120302,
         "summary": {
@@ -10207,7 +10201,6 @@
         },
         "articleUrl": "https://qiita.com/tinybugbot/items/087e21450f9bd3ee6063",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "COP OpenCL VDB",
         "articleId": 2026120401,
         "summary": {
@@ -10230,7 +10223,6 @@
         },
         "articleUrl": "https://zenn.dev/kickbase/articles/261c6b850432f8",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "UI Workflow",
         "articleId": 2026120402,
         "summary": {
@@ -10253,7 +10245,6 @@
         },
         "articleUrl": "https://sugi-iggy.blogspot.com/2026/12/amd-materialx-library-houdini.html",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "MaterialX Python Displacement",
         "articleId": 2026120501,
         "summary": {
@@ -10277,7 +10268,6 @@
         },
         "articleUrl": "https://qiita.com/amateras/items/d52eb7cb51accb2f8a82",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "VEX SOP NDC",
         "articleId": 2026120502,
         "summary": {
@@ -10301,7 +10291,6 @@
         },
         "articleUrl": "https://qiita.com/maxima_hikky/items/505b9c2b3bb25e319c65",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "SOP VEX OpenCL COP VDB",
         "articleId": 2026120601,
         "summary": {
@@ -10325,7 +10314,6 @@
         },
         "articleUrl": "https://qiita.com/amateras/items/5e53977a010a68bfa805",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "HScript VEX Workflow",
         "articleId": 2026120602,
         "summary": {
@@ -10349,7 +10337,6 @@
         },
         "articleUrl": "https://qiita.com/Kaito_Kachi/items/b5fe2f0919348cc7c56f",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "SOP APEX Rigging Math",
         "articleId": 2026120701,
         "summary": {
@@ -10372,7 +10359,6 @@
         },
         "articleUrl": "https://sugi-iggy.blogspot.com/2026/12/content-library-ground-explosionmantra.html",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "Pyro Karma Solaris VDB",
         "articleId": 2026120702,
         "summary": {
@@ -10395,7 +10381,6 @@
         },
         "articleUrl": "https://qiita.com/chironamo/items/a81d908ceff40e34fb9c",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "SOP Vellum Simulation",
         "articleId": 2026120801,
         "summary": {
@@ -10418,7 +10403,6 @@
         },
         "articleUrl": "https://qiita.com/kurakage/items/643aafafe7393ebf3123",
         "categories": "Houdini Apprentice",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/happrentice",
         "tags": "Pipeline Workflow Windows",
         "articleId": 2026120802,
         "summary": {
@@ -10442,7 +10426,6 @@
         },
         "articleUrl": "https://qiita.com/maxima_hikky/items/4667bd43fa7c6485ebc4",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "SOP COP LOP Copernicus",
         "articleId": 2026120901,
         "summary": {
@@ -10465,7 +10448,6 @@
         },
         "articleUrl": "https://blog.jhorikawa.com/posts/houdini-ceramic-tile-workshop/",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "VEX Education Fabrication",
         "articleId": 2026121001,
         "summary": {
@@ -10488,7 +10470,6 @@
         },
         "articleUrl": "https://note.com/puramaike/n/nd29d73642eae",
         "categories": "Houdini",
-        "calendarUrl": "https://qiita.com/advent-calendar/2026/houdini",
         "tags": "COP Copernicus Texture",
         "articleId": 2026121101,
         "summary": {

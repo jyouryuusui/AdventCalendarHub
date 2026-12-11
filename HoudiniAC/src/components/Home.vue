@@ -88,7 +88,6 @@
     <template v-slot:item.articleId="{ item }">
       <div>
         <span class="creationDate">{{ item.creationDate }}</span>
-        <a v-if="item.calendarUrl" :href="item.calendarUrl" class="ml-2" target="_blank" rel="noopener noreferrer">{{ item.categories }}</a>
 
         <div class="titlediv">
           <a v-if="item.articleUrl!=''" :href="item.articleUrl" target="_blank" class="title" rel="noopener noreferrer">{{item.title[locale]}}</a>
@@ -155,7 +154,6 @@
       <div>
         <div class="my-2">
         <span class="creationDate">{{ item.creationDate }}</span>
-        <a v-if="item.calendarUrl" :href="item.calendarUrl" class="ml-2" target="_blank" rel="noopener noreferrer">{{ item.categories }}</a>
 
 
       </div>
