@@ -22,6 +22,7 @@ export interface Article {
       title: {[key: string]: string};
       summary:  {[key: string]: string};
       author: string;
+      twitterUrl?: string;
       userId: string,
       icon: string;
       thumbnailUrl: string;

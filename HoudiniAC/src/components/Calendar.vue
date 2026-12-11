@@ -288,6 +288,8 @@
                   <span v-else class="mx-1">
                   {{ selectedCard.customData.author }}
                   </span>
+                  <a v-if="selectedCard.customData.twitterUrl" :href="selectedCard.customData.twitterUrl"
+                    :aria-label="selectedCard.customData.author + ' (X)'" target="_blank" rel="noopener noreferrer">X</a>
                 </v-card-text>
               </v-row>
               <v-row cols="12">
@@ -595,6 +597,7 @@ onMounted(async () => {
         en: article.title.en
       },
       author: article.author.name,
+      twitterUrl: article.author.twitterUrl,
       summary: {
         ja: article.summary.ja,
         en: article.summary.en
