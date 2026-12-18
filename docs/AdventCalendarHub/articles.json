@@ -1,7 +1,7 @@
 {
     "title": "Houdini Advent Calendar Hub",
     "author": "jyouryuusui",
-    "lastUpdated": "2026-12-11T18:27:30+09:00",
+    "lastUpdated": "2026-12-18T13:39:34+09:00",
     "categorie": "Houdini",
     "calendarTags":"2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
     "tags": "Recommend SOP VEX ROP DOP COP CHOP Math HoudiniEngine HScript Python",
@@ -10434,6 +10434,28 @@
         }
     },
     {
+        "thumbnailUrl": "2026120902.jpg",
+        "creationDate": "2026-12-09",
+        "author": {
+            "name": "@kurakage",
+            "icon": "kurakage.jpg",
+            "qiitaUrl": "https://qiita.com/kurakage",
+            "twitterUrl": "https://x.com/kuramaKageya"
+        },
+        "title": {
+            "ja": "USD ROP の Save Style を理解する",
+            "en": "Understanding Save Style in the USD ROP"
+        },
+        "articleUrl": "https://qiita.com/kurakage/items/2d9fe9feb01d24912978",
+        "categories": "Houdini Apprentice",
+        "tags": "USD ROP Solaris",
+        "articleId": 2026120902,
+        "summary": {
+            "ja": "この記事では、SolarisのUSD ROPにある4種類のSave Styleを、同じシーンを書き出したときのファイル構成で比較します。保存先が未指定のライトとカメラ、サブレイヤーとして読み込んだ地面、参照で配置した椅子を例に、どのレイヤーがまとまり、どのファイルが外部に残るかを図解します。シーンを一つのファイルにまとめたいときの設定も分かります。",
+            "en": "Four USD ROP Save Style options produce different file layouts for the same Solaris scene. A diagram tracks lights and a camera with no save path, a ground sublayer and a referenced chair. It shows which files each option writes, which it reuses and how to deliver a single self-contained asset."
+        }
+    },
+    {
         "thumbnailUrl": "2026121001.jpg",
         "creationDate": "2026-12-10",
         "author": {
@@ -10456,6 +10478,28 @@
         }
     },
     {
+        "thumbnailUrl": "2026121002.jpg",
+        "creationDate": "2026-12-10",
+        "author": {
+            "name": "@sugiggy",
+            "icon": "sugiggy.jpg",
+            "qiitaUrl": "https://qiita.com/sugiggy",
+            "twitterUrl": "https://x.com/sugiggy"
+        },
+        "title": {
+            "ja": "AIでVDBを圧縮する「VQVDB」を検証してみた",
+            "en": "Testing VQVDB for AI-based volume compression"
+        },
+        "articleUrl": "https://sugi-iggy.blogspot.com/2026/12/aivdbvqvdb.html",
+        "categories": "Houdini Apprentice",
+        "tags": "VDB Volume Karma AI",
+        "articleId": 2026121002,
+        "summary": {
+            "ja": "この記事では、Houdini 22でVQVDBをビルドし、雲のデータを圧縮してKarma XPUで描画した結果を紹介します。タイルの保存と値の正規化を修正し、492MBの雲を11.3MBに圧縮。光を変えた60フレームで見た目を比較し、描画前にVDBへ戻すためメモリ使用量が減らない点や、爆発の連番で炎がちらつく問題も報告します。",
+            "en": "With fixes to tile storage and value normalization, VQVDB compresses a 492 MB cloud to 11.3 MB in Houdini 22. Karma XPU renders look nearly identical across 60 frames of changing light. Decoding the volume before rendering leaves memory use unchanged, and an animated explosion reveals flicker in the flames."
+        }
+    },
+    {
         "thumbnailUrl": "2026121101.jpg",
         "creationDate": "2026-12-11",
         "author": {
@@ -10475,6 +10519,166 @@
         "summary": {
             "ja": "この記事では、CopernicusのKnitとカーブ系ノードを使って、手編みのレースに見えるテクスチャを組み立てる手順を紹介します。Knitで編み目の部品を作り、Layer from CurvesのUVに沿って模様を配置。パーツを交互に重ね、最後にノイズでわずかにゆがめて均一さを崩します。仕上げた模様をVellumで変形させた布に貼った結果まで確認できます。",
             "en": "Knit and curve nodes in Copernicus produce a lace texture from small stitch motifs. The author arranges motifs along curve UVs, alternates the layers, and adds noise-driven distortion for a softer handmade appearance. A Vellum-draped piece of cloth shows the finished texture."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121201.jpg",
+        "creationDate": "2026-12-12",
+        "author": {
+            "name": "@maxima_hikky",
+            "icon": "maxima_hikky.jpg",
+            "qiitaUrl": "https://qiita.com/maxima_hikky",
+            "twitterUrl": "https://x.com/maxima_hikky",
+            "displayName": "Susuki"
+        },
+        "title": {
+            "ja": "[Houdini] 髪の毛の作り方｜毛流れ・毛束・立ち上がりを整えるGrooming",
+            "en": "Controlling hair flow, clumps and root lift in Houdini"
+        },
+        "articleUrl": "https://qiita.com/maxima_hikky/items/7a070911f5a16ce6dd27",
+        "categories": "Houdini",
+        "tags": "SOP Hair Grooming VDB Solaris",
+        "articleId": 2026121201,
+        "summary": {
+            "ja": "この記事では、分け目から大きく流れる髪を例に、毛流れと毛束の形、根元の立ち上がりを整える方法を解説します。手描きのカーブから作ったベクトル場にGuide Advectでガイドを沿わせ、2段階のHair Clumpで大小の束を作ります。頭部のSDFで根元を立ち上げ、頭皮へのめり込みを補正する工程も、配布されているHIPファイルで確認できます。",
+            "en": "Hand-drawn curves define a vector field that guides hair away from a parting with Guide Advect. Two Hair Clump passes shape large and small locks, while a head SDF controls root lift and corrects scalp intersections. A downloadable HIP file separates each stage so readers can adjust the groom."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121202.jpg",
+        "creationDate": "2026-12-12",
+        "author": {
+            "name": "@kit2cuz",
+            "icon": "kit2cuz-2026.jpg",
+            "qiitaUrl": "https://qiita.com/kit2cuz",
+            "twitterUrl": "https://x.com/kit2cuz",
+            "displayName": "Kaz Kitaguchi"
+        },
+        "title": {
+            "ja": "usdviewをhythonじゃなくてpythonで起動する",
+            "en": "Launching usdview with Python instead of hython"
+        },
+        "articleUrl": "https://qiita.com/kit2cuz/items/ac5ba5cccef75e8ac773",
+        "categories": "Houdini Apprentice",
+        "tags": "USD Python Windows Arnold RenderMan",
+        "articleId": 2026121202,
+        "summary": {
+            "ja": "この記事では、WindowsでHoudini付属のusdviewを通常のPythonから起動し、ArnoldやRenderManでUSDシーンを確認する方法を紹介します。レンダラーごとのバッチファイルを示し、Karmaを使う場合はhython版を起動する理由を説明します。キッチンのシーンを例に、Arnoldでビューポートの応答を改善する設定も取り上げます。",
+            "en": "Windows batch files launch the usdview bundled with Houdini through standard Python for Arnold or RenderMan. The author explains why Karma still needs hython in this setup and uses a kitchen scene to demonstrate an Arnold option that improves viewport responsiveness."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121301.jpg",
+        "creationDate": "2026-12-13",
+        "author": {
+            "name": "@O685463",
+            "icon": "O685463.jpg",
+            "qiitaUrl": "https://qiita.com/O685463",
+            "twitterUrl": "https://x.com/O685463",
+            "displayName": "Jun Ozaki"
+        },
+        "title": {
+            "ja": "Houdini 22 で 3DGS｜生成からリグ、リライティングまで",
+            "en": "3D Gaussian Splatting in Houdini 22, from training to rigging and relighting"
+        },
+        "articleUrl": "https://note.com/o685463/n/n61f27bd77231",
+        "categories": "Houdini",
+        "tags": "3DGS Rigging KineFX Lighting Karma",
+        "articleId": 2026121301,
+        "summary": {
+            "ja": "この記事では、カメラが猫の周りを一周する生成動画を使い、Houdini 22で3D Gaussian Splattingのデータを作り、動きと照明を加える実験を紹介します。カメラ位置を推定して学習した粒子群からプロキシメッシュを作り、骨の動きに粒子を追従させます。光を受ける面としてもメッシュを使い、影の出方や見る方向による色の変化を比較します。",
+            "en": "A generated video orbits a cat, providing views for camera estimation and Gaussian splat training in Houdini 22. A proxy mesh built from the splats drives skeletal deformation and receives light. Comparisons show how the mesh affects shadows and how rotating the cat changes view-dependent color."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121302.jpg",
+        "creationDate": "2026-12-13",
+        "author": {
+            "name": "@jyouryuusui",
+            "icon": "jyouryuusui.jpg",
+            "qiitaUrl": "https://qiita.com/jyouryuusui",
+            "twitterUrl": "https://x.com/jyouryuusui"
+        },
+        "title": {
+            "ja": "CodexとHoudiniで大坂城",
+            "en": "Building Osaka Castle with Codex and Houdini"
+        },
+        "articleUrl": "https://qiita.com/jyouryuusui/items/8e595f63357620a3df18",
+        "categories": "Houdini Apprentice",
+        "tags": "AI MCP Python USD Karma",
+        "articleId": 2026121302,
+        "summary": {
+            "ja": "この記事では、CodexとHoudiniでかつての大坂城と城下町を映像にした過程を、作業時間やトークンの利用記録とともに振り返ります。建物などのパーツごとにPythonでUSDを生成し、Houdiniに読み込んでKarma XPUで描画。橋の先に道を通す修正や、複数の復元案がある天守の形を決める際に、どんな指示が必要だったかを紹介します。",
+            "en": "The author reconstructs historic Osaka Castle and its town with Codex, generating USD files for individual parts in Python and rendering them in Houdini with Karma XPU. Work logs track time and token use. Examples of art direction include connecting roads to bridges and choosing among reconstructions of the castle keep."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121401.jpg",
+        "creationDate": "2026-12-14",
+        "author": {
+            "name": "@kurosawa",
+            "icon": "kurosawa-2026.jpg",
+            "qiitaUrl": "https://qiita.com/kurosawa",
+            "twitterUrl": "https://x.com/kurosaurus",
+            "displayName": "t kurosawa"
+        },
+        "title": {
+            "ja": "はじめてのAI活用：Houdiniのノードを読んでもらう",
+            "en": "Getting started with AI by asking it to explain Houdini nodes"
+        },
+        "articleUrl": "https://note.com/thesaurus/n/n62581462d8d4",
+        "categories": "Houdini",
+        "tags": "AI Python SOP COP",
+        "articleId": 2026121401,
+        "summary": {
+            "ja": "この記事では、Houdiniのノードのつながりや設定をAIに読み解いてもらう方法を紹介します。配布されているPythonスクリプトで、選択したノードの接続、既定値を含むパラメーター、VEXをJSONに書き出し、内容を確認してからChatGPTやGeminiに渡します。目玉焼きをのせたパンの作例では、形状の属性がCopernicusで焼き色や気泡にどう使われるかをたどります。",
+            "en": "A downloadable Python script exports selected Houdini nodes, connections, parameter values and VEX to JSON. Readers can review the file before sharing it with ChatGPT or Gemini. In a fried egg on toast example, the explanation follows geometry attributes into Copernicus to show how they control browning and tiny air pockets in the bread."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121501.jpg",
+        "creationDate": "2026-12-15",
+        "author": {
+            "name": "@cr_coyote",
+            "icon": "cr_coyote.jpg",
+            "qiitaUrl": "https://qiita.com/cr_coyote",
+            "twitterUrl": "https://x.com/cr_coyote",
+            "displayName": "COYOTE TAチーム"
+        },
+        "title": {
+            "ja": "【Houdini】UE5でML Deformerを使ってみよう",
+            "en": "Using UE5 ML Deformer with training data from Houdini"
+        },
+        "articleUrl": "https://3d.crdg.jp/tech/archives/7459",
+        "categories": "Houdini",
+        "tags": "UnrealEngine PDG Simulation Alembic",
+        "articleId": 2026121501,
+        "summary": {
+            "ja": "この記事では、カピバラの動きに合わせて服にしわが寄るように、Houdiniで学習データを作り、UE5のML Deformerで変形を再現する手順を解説します。関節の可動域からポーズを生成し、PDGで衣服のシミュレーションと書き出しを自動化します。学習用のポーズを約100から5,000以上に増やして設定を見直した結果や、体が服を突き抜ける箇所への対処も紹介します。",
+            "en": "A capybara’s shirt illustrates how to train UE5 ML Deformer to reproduce cloth wrinkles. Houdini generates poses within joint limits, and PDG automates cloth simulations and exports. The author compares results after expanding the training set from about 100 poses to over 5,000, tuning the model and addressing clipping."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121701.jpg",
+        "creationDate": "2026-12-17",
+        "author": {
+            "name": "@ijiVFX",
+            "icon": "ijiVFX-2026.jpg",
+            "qiitaUrl": "https://qiita.com/ijiVFX",
+            "twitterUrl": "https://x.com/ijiVFX",
+            "displayName": "ijichi masaharu"
+        },
+        "title": {
+            "ja": "セールスマンは一筆書きの夢を見るか？",
+            "en": "Does the traveling salesman dream of drawing in one stroke?"
+        },
+        "articleUrl": "https://qiita.com/ijiVFX/items/00ef71e96089690eab0d",
+        "categories": "Houdini",
+        "tags": "SOP VEX Math COP",
+        "articleId": 2026121701,
+        "summary": {
+            "ja": "この記事では、順番がばらばらの点を輪郭に沿って一周する線で結ぶ問題を、巡回セールスマン問題として考えます。角度順に結ぶと線が内外を行き来するC字形を例に、近い点から順につないで一周し、2-optで区間を反転して交差をほどく方法をVEXで解説します。画像の明暗に応じて点を散らし、一本の線で絵を描くTSPアートにも応用します。",
+            "en": "Sorting points by angle can send a line back and forth across a C-shaped outline. Treating the task as a traveling salesman problem, the author builds a nearest-neighbor tour in VEX and reverses sections with 2-opt to remove crossings. Scattering points by image brightness turns the technique into single-line art."
         }
     }
   ]
