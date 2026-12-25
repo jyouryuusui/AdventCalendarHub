@@ -1,7 +1,7 @@
 {
     "title": "Houdini Advent Calendar Hub",
     "author": "jyouryuusui",
-    "lastUpdated": "2026-12-11T18:27:30+09:00",
+    "lastUpdated": "2026-12-26T01:18:34+09:00",
     "categorie": "Houdini",
     "calendarTags":"2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
     "tags": "Recommend SOP VEX ROP DOP COP CHOP Math HoudiniEngine HScript Python",
@@ -10434,6 +10434,28 @@
         }
     },
     {
+        "thumbnailUrl": "2026120902.jpg",
+        "creationDate": "2026-12-09",
+        "author": {
+            "name": "@kurakage",
+            "icon": "kurakage.jpg",
+            "qiitaUrl": "https://qiita.com/kurakage",
+            "twitterUrl": "https://x.com/kuramaKageya"
+        },
+        "title": {
+            "ja": "USD ROP の Save Style を理解する",
+            "en": "Understanding Save Style in the USD ROP"
+        },
+        "articleUrl": "https://qiita.com/kurakage/items/2d9fe9feb01d24912978",
+        "categories": "Houdini Apprentice",
+        "tags": "USD ROP Solaris",
+        "articleId": 2026120902,
+        "summary": {
+            "ja": "この記事では、SolarisのUSD ROPにある4種類のSave Styleを、同じシーンを書き出したときのファイル構成で比較します。保存先が未指定のライトとカメラ、サブレイヤーとして読み込んだ地面、参照で配置した椅子を例に、どのレイヤーがまとまり、どのファイルが外部に残るかを図解します。シーンを一つのファイルにまとめたいときの設定も分かります。",
+            "en": "Four USD ROP Save Style options produce different file layouts for the same Solaris scene. A diagram tracks lights and a camera with no save path, a ground sublayer and a referenced chair. It shows which files each option writes, which it reuses and how to deliver a single self-contained asset."
+        }
+    },
+    {
         "thumbnailUrl": "2026121001.jpg",
         "creationDate": "2026-12-10",
         "author": {
@@ -10456,6 +10478,28 @@
         }
     },
     {
+        "thumbnailUrl": "2026121002.jpg",
+        "creationDate": "2026-12-10",
+        "author": {
+            "name": "@sugiggy",
+            "icon": "sugiggy.jpg",
+            "qiitaUrl": "https://qiita.com/sugiggy",
+            "twitterUrl": "https://x.com/sugiggy"
+        },
+        "title": {
+            "ja": "AIでVDBを圧縮する「VQVDB」を検証してみた",
+            "en": "Testing VQVDB for AI-based volume compression"
+        },
+        "articleUrl": "https://sugi-iggy.blogspot.com/2026/12/aivdbvqvdb.html",
+        "categories": "Houdini Apprentice",
+        "tags": "VDB Volume Karma AI",
+        "articleId": 2026121002,
+        "summary": {
+            "ja": "この記事では、Houdini 22でVQVDBをビルドし、雲のデータを圧縮してKarma XPUで描画した結果を紹介します。タイルの保存と値の正規化を修正し、492MBの雲を11.3MBに圧縮。光を変えた60フレームで見た目を比較し、描画前にVDBへ戻すためメモリ使用量が減らない点や、爆発の連番で炎がちらつく問題も報告します。",
+            "en": "With fixes to tile storage and value normalization, VQVDB compresses a 492 MB cloud to 11.3 MB in Houdini 22. Karma XPU renders look nearly identical across 60 frames of changing light. Decoding the volume before rendering leaves memory use unchanged, and an animated explosion reveals flicker in the flames."
+        }
+    },
+    {
         "thumbnailUrl": "2026121101.jpg",
         "creationDate": "2026-12-11",
         "author": {
@@ -10475,6 +10519,660 @@
         "summary": {
             "ja": "この記事では、CopernicusのKnitとカーブ系ノードを使って、手編みのレースに見えるテクスチャを組み立てる手順を紹介します。Knitで編み目の部品を作り、Layer from CurvesのUVに沿って模様を配置。パーツを交互に重ね、最後にノイズでわずかにゆがめて均一さを崩します。仕上げた模様をVellumで変形させた布に貼った結果まで確認できます。",
             "en": "Knit and curve nodes in Copernicus produce a lace texture from small stitch motifs. The author arranges motifs along curve UVs, alternates the layers, and adds noise-driven distortion for a softer handmade appearance. A Vellum-draped piece of cloth shows the finished texture."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121102.jpg",
+        "creationDate": "2026-12-11",
+        "author": {
+            "name": "@kickbase",
+            "icon": "kickbase-2026.jpg",
+            "qiitaUrl": "https://qiita.com/kickbase",
+            "twitterUrl": "https://x.com/kickbase"
+        },
+        "title": {
+            "ja": "Houdini: 最近増えた、ちょっと便利なVEX関数",
+            "en": "Handy VEX functions introduced in Houdini 20.5 through 22"
+        },
+        "articleUrl": "https://zenn.dev/kickbase/articles/87afdea25d0ab9",
+        "categories": "Houdini Apprentice",
+        "tags": "VEX Math Animation Python",
+        "articleId": 2026121102,
+        "summary": {
+            "ja": "この記事では、Houdini 20.5から22で加わったVEX関数を、配布されているHIPファイルで試せる3つの例で紹介します。sinpiとcospiで周期の計算に残る小さな誤差を抑え、minjerkで球が滑らかに動き出して止まる様子を等速移動と比較します。py_dumpsとpy_loadsでPython SOPと辞書を受け渡す手順や、空の辞書が返る条件も解説します。",
+            "en": "Three examples in a downloadable HIP file show how sinpi and cospi avoid rounding errors, how minjerk eases a sphere into and out of motion, and how py_dumps and py_loads exchange dictionaries with a Python SOP. The last example explains why some Python values produce an empty dictionary in VEX."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121201.jpg",
+        "creationDate": "2026-12-12",
+        "author": {
+            "name": "@maxima_hikky",
+            "icon": "maxima_hikky.jpg",
+            "qiitaUrl": "https://qiita.com/maxima_hikky",
+            "twitterUrl": "https://x.com/maxima_hikky",
+            "displayName": "Susuki"
+        },
+        "title": {
+            "ja": "[Houdini] 髪の毛の作り方｜毛流れ・毛束・立ち上がりを整えるGrooming",
+            "en": "Controlling hair flow, clumps and root lift in Houdini"
+        },
+        "articleUrl": "https://qiita.com/maxima_hikky/items/7a070911f5a16ce6dd27",
+        "categories": "Houdini",
+        "tags": "SOP Hair Grooming VDB Solaris",
+        "articleId": 2026121201,
+        "summary": {
+            "ja": "この記事では、分け目から大きく流れる髪を例に、毛流れと毛束の形、根元の立ち上がりを整える方法を解説します。手描きのカーブから作ったベクトル場にGuide Advectでガイドを沿わせ、2段階のHair Clumpで大小の束を作ります。頭部のSDFで根元を立ち上げ、頭皮へのめり込みを補正する工程も、配布されているHIPファイルで確認できます。",
+            "en": "Hand-drawn curves define a vector field that guides hair away from a parting with Guide Advect. Two Hair Clump passes shape large and small locks, while a head SDF controls root lift and corrects scalp intersections. A downloadable HIP file separates each stage so readers can adjust the groom."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121202.jpg",
+        "creationDate": "2026-12-12",
+        "author": {
+            "name": "@kit2cuz",
+            "icon": "kit2cuz-2026.jpg",
+            "qiitaUrl": "https://qiita.com/kit2cuz",
+            "twitterUrl": "https://x.com/kit2cuz",
+            "displayName": "Kaz Kitaguchi"
+        },
+        "title": {
+            "ja": "usdviewをhythonじゃなくてpythonで起動する",
+            "en": "Launching usdview with Python instead of hython"
+        },
+        "articleUrl": "https://qiita.com/kit2cuz/items/ac5ba5cccef75e8ac773",
+        "categories": "Houdini Apprentice",
+        "tags": "USD Python Windows Arnold RenderMan",
+        "articleId": 2026121202,
+        "summary": {
+            "ja": "この記事では、WindowsでHoudini付属のusdviewを通常のPythonから起動し、ArnoldやRenderManでUSDシーンを確認する方法を紹介します。レンダラーごとのバッチファイルを示し、Karmaを使う場合はhython版を起動する理由を説明します。キッチンのシーンを例に、Arnoldでビューポートの応答を改善する設定も取り上げます。",
+            "en": "Windows batch files launch the usdview bundled with Houdini through standard Python for Arnold or RenderMan. The author explains why Karma still needs hython in this setup and uses a kitchen scene to demonstrate an Arnold option that improves viewport responsiveness."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121301.jpg",
+        "creationDate": "2026-12-13",
+        "author": {
+            "name": "@O685463",
+            "icon": "O685463.jpg",
+            "qiitaUrl": "https://qiita.com/O685463",
+            "twitterUrl": "https://x.com/O685463",
+            "displayName": "Jun Ozaki"
+        },
+        "title": {
+            "ja": "Houdini 22 で 3DGS｜生成からリグ、リライティングまで",
+            "en": "3D Gaussian Splatting in Houdini 22, from training to rigging and relighting"
+        },
+        "articleUrl": "https://note.com/o685463/n/n61f27bd77231",
+        "categories": "Houdini",
+        "tags": "3DGS Rigging KineFX Lighting Karma",
+        "articleId": 2026121301,
+        "summary": {
+            "ja": "この記事では、カメラが猫の周りを一周する生成動画を使い、Houdini 22で3D Gaussian Splattingのデータを作り、動きと照明を加える実験を紹介します。カメラ位置を推定して学習した粒子群からプロキシメッシュを作り、骨の動きに粒子を追従させます。光を受ける面としてもメッシュを使い、影の出方や見る方向による色の変化を比較します。",
+            "en": "A generated video orbits a cat, providing views for camera estimation and Gaussian splat training in Houdini 22. A proxy mesh built from the splats drives skeletal deformation and receives light. Comparisons show how the mesh affects shadows and how rotating the cat changes view-dependent color."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121302.jpg",
+        "creationDate": "2026-12-13",
+        "author": {
+            "name": "@jyouryuusui",
+            "icon": "jyouryuusui.jpg",
+            "qiitaUrl": "https://qiita.com/jyouryuusui",
+            "twitterUrl": "https://x.com/jyouryuusui"
+        },
+        "title": {
+            "ja": "CodexとHoudiniで大坂城",
+            "en": "Building Osaka Castle with Codex and Houdini"
+        },
+        "articleUrl": "https://qiita.com/jyouryuusui/items/8e595f63357620a3df18",
+        "categories": "Houdini Apprentice",
+        "tags": "AI MCP Python USD Karma",
+        "articleId": 2026121302,
+        "summary": {
+            "ja": "この記事では、CodexとHoudiniでかつての大坂城と城下町を映像にした過程を、作業時間やトークンの利用記録とともに振り返ります。建物などのパーツごとにPythonでUSDを生成し、Houdiniに読み込んでKarma XPUで描画。橋の先に道を通す修正や、複数の復元案がある天守の形を決める際に、どんな指示が必要だったかを紹介します。",
+            "en": "The author reconstructs historic Osaka Castle and its town with Codex, generating USD files for individual parts in Python and rendering them in Houdini with Karma XPU. Work logs track time and token use. Examples of art direction include connecting roads to bridges and choosing among reconstructions of the castle keep."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121401.jpg",
+        "creationDate": "2026-12-14",
+        "author": {
+            "name": "@kurosawa",
+            "icon": "kurosawa-2026.jpg",
+            "qiitaUrl": "https://qiita.com/kurosawa",
+            "twitterUrl": "https://x.com/kurosaurus",
+            "displayName": "t kurosawa"
+        },
+        "title": {
+            "ja": "はじめてのAI活用：Houdiniのノードを読んでもらう",
+            "en": "Getting started with AI by asking it to explain Houdini nodes"
+        },
+        "articleUrl": "https://note.com/thesaurus/n/n62581462d8d4",
+        "categories": "Houdini",
+        "tags": "AI Python SOP COP",
+        "articleId": 2026121401,
+        "summary": {
+            "ja": "この記事では、Houdiniのノードのつながりや設定をAIに読み解いてもらう方法を紹介します。配布されているPythonスクリプトで、選択したノードの接続、既定値を含むパラメーター、VEXをJSONに書き出し、内容を確認してからChatGPTやGeminiに渡します。目玉焼きをのせたパンの作例では、形状の属性がCopernicusで焼き色や気泡にどう使われるかをたどります。",
+            "en": "A downloadable Python script exports selected Houdini nodes, connections, parameter values and VEX to JSON. Readers can review the file before sharing it with ChatGPT or Gemini. In a fried egg on toast example, the explanation follows geometry attributes into Copernicus to show how they control browning and tiny air pockets in the bread."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121402.jpg",
+        "creationDate": "2026-12-14",
+        "author": {
+            "name": "@Borndigital_Yoshida",
+            "icon": "Borndigital_Yoshida.jpg",
+            "qiitaUrl": "https://qiita.com/Borndigital_Yoshida",
+            "twitterUrl": "https://x.com/hiromi_y2022",
+            "displayName": "吉田 ボーンデジタル"
+        },
+        "title": {
+            "ja": "[Houdini 22] Pyro COPに独自のフィールドを足す ― feedbackの仕組みをCandle Flameから学ぶ",
+            "en": "Adding a custom field to Pyro COP in Houdini 22 with Candle Flame and feedback"
+        },
+        "articleUrl": "https://note.com/borndigital_tech/n/nebd4662dc07e",
+        "categories": "Houdini Apprentice",
+        "tags": "COP Pyro VDB Simulation",
+        "articleId": 2026121402,
+        "summary": {
+            "ja": "この記事では、Houdini 22のCandle Flameを例に、Pyro COPで独自のフィールドを次の計算ステップに引き継ぐ仕組みを解説します。炎の青い部分を決めるマスクがfeedbackを通って更新される流れを追い、芯の上だけに浮力をかける筒状のマスクを追加します。風で炎を揺らす方法や、すすに縞が出るときのサブステップ調整も紹介します。",
+            "en": "The Candle Flame recipe shows how Pyro COP carries a mask from one simulation step to the next through feedback. After tracing the mask for the blue part of the flame, the author adds a cylindrical buoyancy mask above the wick, varies the wind and adjusts substeps to smooth out streaks in the soot."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121501.jpg",
+        "creationDate": "2026-12-15",
+        "author": {
+            "name": "@cr_coyote",
+            "icon": "cr_coyote.jpg",
+            "qiitaUrl": "https://qiita.com/cr_coyote",
+            "twitterUrl": "https://x.com/cr_coyote",
+            "displayName": "COYOTE TAチーム"
+        },
+        "title": {
+            "ja": "【Houdini】UE5でML Deformerを使ってみよう",
+            "en": "Using UE5 ML Deformer with training data from Houdini"
+        },
+        "articleUrl": "https://3d.crdg.jp/tech/archives/7459",
+        "categories": "Houdini",
+        "tags": "UnrealEngine PDG Simulation Alembic",
+        "articleId": 2026121501,
+        "summary": {
+            "ja": "この記事では、カピバラの動きに合わせて服にしわが寄るように、Houdiniで学習データを作り、UE5のML Deformerで変形を再現する手順を解説します。関節の可動域からポーズを生成し、PDGで衣服のシミュレーションと書き出しを自動化します。学習用のポーズを約100から5,000以上に増やして設定を見直した結果や、体が服を突き抜ける箇所への対処も紹介します。",
+            "en": "A capybara’s shirt illustrates how to train UE5 ML Deformer to reproduce cloth wrinkles. Houdini generates poses within joint limits, and PDG automates cloth simulations and exports. The author compares results after expanding the training set from about 100 poses to over 5,000, tuning the model and addressing clipping."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121502.jpg",
+        "creationDate": "2026-12-15",
+        "author": {
+            "name": "@sugiggy",
+            "icon": "sugiggy.jpg",
+            "qiitaUrl": "https://qiita.com/sugiggy",
+            "twitterUrl": "https://x.com/sugiggy"
+        },
+        "title": {
+            "ja": "デフォルトより最大75倍速いVolume Deformer を作った",
+            "en": "Building a volume deformer up to 75 times faster than the default"
+        },
+        "articleUrl": "https://sugi-iggy.blogspot.com/2026/12/llm-volume-deformer-75.html",
+        "categories": "Houdini Apprentice",
+        "tags": "Volume VDB Pyro HDA Math",
+        "articleId": 2026121502,
+        "summary": {
+            "ja": "この記事では、煙や爆発を少ない格子点で変形するHDA「Volume Point Deform」を紹介します。1,000点のケージから空間の変形を補間し、速度ベクトルも形に合わせて回転させます。標準のVolume Deformと比べて筆者のテストで6.7〜75倍の速度が出た理由を説明し、局所的な変形や圧縮時の密度補正が必要な場面での制約も示します。",
+            "en": "Volume Point Deform interpolates a volume warp from a 1,000-point cage and rotates velocity vectors with the deformation. The author reports a 6.7× to 75× speedup over Volume Deform in smoke and explosion tests, and describes limitations with fine local changes and density correction under compression."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121601.jpg",
+        "creationDate": "2026-12-16",
+        "author": {
+            "name": "@3DbenkyouPUIPUI",
+            "icon": "3DbenkyouPUIPUI.jpg",
+            "qiitaUrl": "https://qiita.com/3DbenkyouPUIPUI",
+            "twitterUrl": "https://x.com/3DbenkyouPUIPUI"
+        },
+        "title": {
+            "ja": "散策からトタン張りの家を作るまで｜Houdini×UE5とAI協業（Astra 6.3＋Opus 5.6 etc.）",
+            "en": "From a neighborhood walk to a corrugated metal house with Houdini, UE5 and AI"
+        },
+        "articleUrl": "https://qiita.com/3DbenkyouPUIPUI/items/6b08def044ed0688652f",
+        "categories": "Houdini",
+        "tags": "SOP COP HDA UnrealEngine AI",
+        "articleId": 2026121601,
+        "summary": {
+            "ja": "この記事では、散策中に見つけた古い建物をヒントに、森の中に傾いて立つトタン張りの家をHoudiniとUE5で作った過程を振り返ります。塗膜がめくれる錆と波板が欠ける錆を作り分け、メッシュとCopernicusのテクスチャを組み合わせます。AIに操作を任せながら、ベランダの歪みや窓の奥の人影をどう直したか、修正前後の画像で比較します。",
+            "en": "Observations from a walk inspire a leaning house clad in corrugated metal. The artist combines mesh details and Copernicus textures to distinguish peeling paint from rust eating through sheet metal. Before-and-after images show how the artist directed AI tools in Houdini and UE5 to adjust the balcony and a figure behind a window."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121602.jpg",
+        "creationDate": "2026-12-16",
+        "author": {
+            "name": "@Kaito_Kachi",
+            "icon": "Kaito_Kachi-2026.jpg",
+            "qiitaUrl": "https://qiita.com/Kaito_Kachi",
+            "twitterUrl": "https://x.com/E79A86E4BABA",
+            "displayName": "Kaito Kachi"
+        },
+        "title": {
+            "ja": "Linear Solver SOPで遊ぼう",
+            "en": "Two practical experiments with Linear Solver SOP"
+        },
+        "articleUrl": "https://qiita.com/Kaito_Kachi/items/5a3feb159af5215c1a9a",
+        "categories": "Houdini Apprentice",
+        "tags": "SOP VEX Math Rigging",
+        "articleId": 2026121602,
+        "summary": {
+            "ja": "この記事では、Linear Solver SOPで形状から制御に必要な値を逆算する作例を2つ紹介します。まずポリラインの点から3次ベジェ曲線のハンドルを求め、両端を固定して元の線と始点・終点をそろえます。次にスキンウェイトと変形後のモデルからボーンの変換行列を推定し、Bone Deform SOPで元のポーズをどこまで再現できるか確かめます。",
+            "en": "Two examples use Linear Solver SOP to recover controls from geometry. The first fits a cubic Bézier curve to a polyline while keeping both endpoints fixed. The second estimates bone transforms from skin weights and a deformed mesh, then tests the reconstructed pose with Bone Deform SOP."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121701.jpg",
+        "creationDate": "2026-12-17",
+        "author": {
+            "name": "@ijiVFX",
+            "icon": "ijiVFX-2026.jpg",
+            "qiitaUrl": "https://qiita.com/ijiVFX",
+            "twitterUrl": "https://x.com/ijiVFX",
+            "displayName": "ijichi masaharu"
+        },
+        "title": {
+            "ja": "セールスマンは一筆書きの夢を見るか？",
+            "en": "Does the traveling salesman dream of drawing in one stroke?"
+        },
+        "articleUrl": "https://qiita.com/ijiVFX/items/00ef71e96089690eab0d",
+        "categories": "Houdini",
+        "tags": "SOP VEX Math COP",
+        "articleId": 2026121701,
+        "summary": {
+            "ja": "この記事では、順番がばらばらの点を輪郭に沿って一周する線で結ぶ問題を、巡回セールスマン問題として考えます。角度順に結ぶと線が内外を行き来するC字形を例に、近い点から順につないで一周し、2-optで区間を反転して交差をほどく方法をVEXで解説します。画像の明暗に応じて点を散らし、一本の線で絵を描くTSPアートにも応用します。",
+            "en": "Sorting points by angle can send a line back and forth across a C-shaped outline. Treating the task as a traveling salesman problem, the author builds a nearest-neighbor tour in VEX and reverses sections with 2-opt to remove crossings. Scattering points by image brightness turns the technique into single-line art."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121702.jpg",
+        "creationDate": "2026-12-17",
+        "author": {
+            "name": "@jyouryuusui",
+            "icon": "jyouryuusui.jpg",
+            "qiitaUrl": "https://qiita.com/jyouryuusui",
+            "twitterUrl": "https://x.com/jyouryuusui"
+        },
+        "title": {
+            "ja": "CVEX入門",
+            "en": "An introduction to CVEX"
+        },
+        "articleUrl": "https://qiita.com/jyouryuusui/items/f68a55b25adb8480c475",
+        "categories": "Houdini Apprentice",
+        "tags": "CVEX VEX SOP Mantra Math",
+        "articleId": 2026121702,
+        "summary": {
+            "ja": "この記事では、Attribute Wrangleの裏で動くCVEXが、呼び出し側と変数をどう結び付けるかを解説します。光と床にそれぞれ縞模様を付けたときの違いをMantraで比べたあと、画素に対応する点からレイを飛ばして球を描きます。レイの移動距離とカメラ方向の奥行きを区別し、形状の変更箇所の検出や折れたスクリーンへの投影補正にも応用します。",
+            "en": "Striped lighting and a striped floor in Mantra illustrate how the calling context binds VEX variables. The author then uses CVEX in Attribute Wrangle to trace a sphere from a grid of pixels, distinguish ray distance from camera depth, detect changes in geometry and correct projection onto a folded screen."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121801.jpg",
+        "creationDate": "2026-12-18",
+        "author": {
+            "name": "@ichin0se",
+            "icon": "ichin0se.jpg",
+            "qiitaUrl": "https://qiita.com/ichin0se",
+            "twitterUrl": "https://x.com/one__no__se__"
+        },
+        "title": {
+            "ja": "HoudiniでシムなしでVolumeをUp-Resする",
+            "en": "Increasing volume resolution in Houdini without resimulating"
+        },
+        "articleUrl": "https://qiita.com/ichin0se/items/489ed4ba71bdcfd2af8a",
+        "categories": "Houdini",
+        "tags": "Volume VDB Pyro Math",
+        "articleId": 2026121801,
+        "summary": {
+            "ja": "この記事では、既存の速度場を使って煙の解像度を上げるFast Fluid Up-ResをHoudiniで試します。速度を逆にたどって過去の位置を求め、最後に一度だけ密度を読み取ることで、補間を繰り返すときのぼけを抑えます。逆追跡で参照範囲が広がるとちらつく理由と、二項フィルターで作った解像度の異なるボリュームを使い分ける考え方も紹介します。",
+            "en": "This Houdini experiment adapts Fast Fluid Up-Res to existing smoke caches. Backtracking through velocity and sampling density only once reduces interpolation blur. The author explains why an expanding sampling footprint can cause flicker and outlines a 3D mipmap approach using binomial filtering."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121802.jpg",
+        "creationDate": "2026-12-18",
+        "author": {
+            "name": "@ichin0se",
+            "icon": "ichin0se.jpg",
+            "qiitaUrl": "https://qiita.com/ichin0se",
+            "twitterUrl": "https://x.com/one__no__se__"
+        },
+        "title": {
+            "ja": "HoudiniからAlembicを書き出したときにUVがでないときの対処法",
+            "en": "Fixing missing UVs in Alembic exports from Houdini"
+        },
+        "articleUrl": "https://qiita.com/ichin0se/items/1cf33b639602f4410a0d",
+        "categories": "Houdini Apprentice",
+        "tags": "Alembic UV SOP VEX",
+        "articleId": 2026121802,
+        "summary": {
+            "ja": "この記事では、HoudiniでUVを持つメッシュをAlembicに書き出しても、Mayaで開くとUVが見えない事例を取り上げます。原因は、一つのポリゴンが同じポイントを複数回参照していたことでした。Clean SOPのFix Overlapsで修正する方法と、Primitive Wrangleで該当する面を削除する方法を試し、どちらもMayaでUVが表示されることを確認します。",
+            "en": "A mesh loses its UVs on the way from Houdini to Maya through Alembic. The culprit is a polygon that references the same point more than once. The author enables Fix Overlaps on Clean SOP in one test and removes the offending faces with a Primitive Wrangle in another. Both exports retain their UVs in Maya."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121901.jpg",
+        "creationDate": "2026-12-19",
+        "author": {
+            "name": "@kickbase",
+            "icon": "kickbase-2026.jpg",
+            "qiitaUrl": "https://qiita.com/kickbase",
+            "twitterUrl": "https://x.com/kickbase"
+        },
+        "title": {
+            "ja": "Houdini: ホバープレビュー付きFont SOP",
+            "en": "Previewing fonts on hover in Font SOP"
+        },
+        "articleUrl": "https://zenn.dev/kickbase/articles/bf79b4bd86a7c3",
+        "categories": "Houdini",
+        "tags": "SOP Python HDA UI Qt",
+        "articleId": 2026121901,
+        "summary": {
+            "ja": "この記事では、フォント一覧にマウスを重ねるとビューポートの文字が切り替わるHDA「Font Ex」を紹介します。標準のFont SOPから取得した書体をQtの一覧に並べ、クリックで確定し、Escで元の書体に戻します。プレビュー中の変更を履歴に残さず、確定後は一度のUndoで戻せるようにしたPythonの実装も解説します。",
+            "en": "Font Ex displays the fonts available to Font SOP in a Qt list and previews each typeface in the viewport on hover. Clicking commits a choice and Esc restores the original. The Python implementation keeps previews out of the undo history so one undo reverses the final selection."
+        }
+    },
+    {
+        "thumbnailUrl": "2026121902.jpg",
+        "creationDate": "2026-12-19",
+        "author": {
+            "name": "@jyouryuusui",
+            "icon": "jyouryuusui.jpg",
+            "qiitaUrl": "https://qiita.com/jyouryuusui",
+            "twitterUrl": "https://x.com/jyouryuusui"
+        },
+        "title": {
+            "ja": "【失敗談】Houdiniで日足データを読み込み、株価チャートを動かしたかった",
+            "en": "What went wrong with my animated stock charts in Houdini"
+        },
+        "articleUrl": "https://qiita.com/jyouryuusui/items/4b8435f72802993d37c7",
+        "categories": "Houdini Apprentice",
+        "tags": "Python VEX SOP Animation DataVisualization",
+        "articleId": 2026121902,
+        "summary": {
+            "ja": "この記事では、240営業日分の株価データを使い、ローソク足が一本ずつ伸び縮みする映像を作った過程を振り返ります。Python SOPで時刻を進め、当日の高値と安値を記録しながらVEXで実体とヒゲを作ります。同じ計算をThree.js版にも使って全1,280フレームの数値を照合し、ブラウザーでのリアルタイム描画を試して制作手段の選び方を考え直します。",
+            "en": "The author animates 240 trading days of candlesticks using a Python SOP for timing and VEX for the bodies and wicks. A real-time Three.js version reproduces the same values across all 1,280 frames, prompting a look at when a browser can handle the job."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122001.jpg",
+        "creationDate": "2026-12-20",
+        "author": {
+            "name": "@amateras",
+            "icon": "amateras-2026.jpg",
+            "qiitaUrl": "https://qiita.com/amateras",
+            "twitterUrl": "https://x.com/phantom_owl",
+            "displayName": "AMATERAS"
+        },
+        "title": {
+            "ja": "RunOverで改善するHoudiniNodeメンテナンス",
+            "en": "Improving Houdini node maintenance with Run Over"
+        },
+        "articleUrl": "https://qiita.com/amateras/items/95fd6004dc595ec0137d",
+        "categories": "Houdini",
+        "tags": "Workflow RunOver",
+        "articleId": 2026122001,
+        "summary": {
+            "ja": "この記事では、Run Overを使ったHoudiniノードのメンテナンスを取り上げる予定です。著者は12月26日に本文を公開すると案内しています。",
+            "en": "The author plans to cover Houdini node maintenance with Run Over and has announced December 26 as the publication date."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122002.jpg",
+        "creationDate": "2026-12-20",
+        "author": {
+            "name": "@amateras",
+            "icon": "amateras-2026.jpg",
+            "qiitaUrl": "https://qiita.com/amateras",
+            "twitterUrl": "https://x.com/phantom_owl",
+            "displayName": "AMATERAS"
+        },
+        "title": {
+            "ja": "VEX本を読んだ感想",
+            "en": "Thoughts on reading a book about VEX"
+        },
+        "articleUrl": "https://qiita.com/amateras/items/08973cdf65633b515d29",
+        "categories": "Houdini Apprentice",
+        "tags": "VEX Books",
+        "articleId": 2026122002,
+        "summary": {
+            "ja": "この記事では、VEXの本を読んだ感想を紹介する予定です。著者は本文を後日公開すると案内しています。",
+            "en": "The author plans to share impressions of a book about VEX. The article page currently carries a notice that the review will follow."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122101.jpg",
+        "creationDate": "2026-12-21",
+        "author": {
+            "name": "@yutsn",
+            "icon": "yutsn.jpg",
+            "qiitaUrl": "https://qiita.com/yutsn",
+            "twitterUrl": "https://x.com/Y_M__TD",
+            "displayName": "マツモト ユウ"
+        },
+        "title": {
+            "ja": "gitでhipを管理してみた",
+            "en": "Trying Git for version control of Houdini HIP files"
+        },
+        "articleUrl": "https://qiita.com/yutsn/items/6a2d4d31b664d6060fd4",
+        "categories": "Houdini",
+        "tags": "Git Python Pipeline Workflow",
+        "articleId": 2026122101,
+        "summary": {
+            "ja": "この記事では、HIPファイルのノードを一つずつPythonコードに書き出し、Gitで変更履歴を管理する試作ツールを紹介します。パラメーターの差分と変更理由を残し、別の案をブランチで試したり、特定のノードだけを前の状態に戻したりできます。hythonの起動で保存に時間がかかる点や、重いキャッシュを外部ファイルに分ける理由も説明します。",
+            "en": "A prototype exports each node in a HIP file as a separate Python script for Git. Artists can inspect parameter changes, record decisions, try alternatives on branches and restore individual nodes. The author also discusses hython startup time and the need to keep large caches outside the repository."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122102.jpg",
+        "creationDate": "2026-12-21",
+        "author": {
+            "name": "@CLTHEN",
+            "icon": "CLTHEN.jpg",
+            "qiitaUrl": "https://qiita.com/CLTHEN",
+            "twitterUrl": "https://x.com/Clthen_t"
+        },
+        "title": {
+            "ja": "アパレルの人間が、Houdiniで服を変身させてみた",
+            "en": "An apparel designer’s skirt transformation in Houdini"
+        },
+        "articleUrl": "https://qiita.com/CLTHEN/items/562bb53a34b6c59600ad",
+        "categories": "Houdini Apprentice",
+        "tags": "SOP Alembic Pyro Karma Animation",
+        "articleId": 2026122102,
+        "summary": {
+            "ja": "この記事では、銀のミニスカートが青いロングスカートに変わる映像の制作を振り返ります。Marvelous Designerから取り込んだ布を最初のフレームで止め、位置とノイズで変身の順番を決めてから、動く布に属性をコピーします。裾が風で揺れても同じひだから変化を始める工夫や、境目の炎がレンダリングに映らなかった原因を紹介します。",
+            "en": "A silver miniskirt transforms into a long blue skirt. The artist computes a dissolve order from position and noise on the first frame, then copies it to animated cloth from Marvelous Designer. This keeps the transition tied to the same folds in the wind. The article also traces a missing flame effect to a stale node reference."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122201.jpg",
+        "creationDate": "2026-12-22",
+        "author": {
+            "name": "@Kaito_Kachi",
+            "icon": "Kaito_Kachi-2026.jpg",
+            "qiitaUrl": "https://qiita.com/Kaito_Kachi",
+            "twitterUrl": "https://x.com/E79A86E4BABA",
+            "displayName": "Kaito Kachi"
+        },
+        "title": {
+            "ja": "FFT COPを使った光学表現",
+            "en": "Simulating optical effects with FFT COP"
+        },
+        "articleUrl": "https://qiita.com/Kaito_Kachi/items/75cbc7c72171ed708b72",
+        "categories": "Houdini",
+        "tags": "COP Copernicus Math OpenCL VEX",
+        "articleId": 2026122201,
+        "summary": {
+            "ja": "この記事では、Houdini 22のFFT COPを使い、明るい点から光が十字に伸びるクロスフィルター効果と、ピントが外れたときのぼけを再現します。単一波長の回折像を拡大縮小して重ねる方法と、角スペクトル法で波長ごとに光の伝わり方を求める方法を紹介します。等色関数で色を計算し、作成したカーネルを写真に畳み込んだ結果も比較できます。",
+            "en": "Houdini 22’s FFT COP produces starburst and defocus effects. The author scales a diffraction pattern across wavelengths for the starburst and uses the angular spectrum method for defocus. Color matching functions turn spectral samples into color, and photographs show the result of convolving each kernel with an image."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122202.jpg",
+        "creationDate": "2026-12-22",
+        "author": {
+            "name": "@ts_bros",
+            "icon": "ts_bros-2026.jpg",
+            "qiitaUrl": "https://qiita.com/ts_bros",
+            "twitterUrl": "https://x.com/ts_bros",
+            "displayName": "Masato Tsuzuki"
+        },
+        "title": {
+            "ja": "toon Shader RnD - 序章 -",
+            "en": "An introduction to toon shader research and development"
+        },
+        "articleUrl": "https://qiita.com/ts_bros/items/81d1f97c4a1d46c24166",
+        "categories": "Houdini Apprentice",
+        "tags": "Shader Toon Mantra SOP",
+        "articleId": 2026122202,
+        "summary": {
+            "ja": "この記事では、Houdini 21のMantraでトゥーンシェーダーを試作し、光の強さをいくつかの段階に分けて明暗を描く基本を振り返ります。リムライトやハイライトの加え方に触れ、曲率を使った表現やカメラからUVを投影する実験を紹介します。輪郭線をSOPで別に描いて調整し、作品の絵柄に合った線を探る作例も掲載しています。",
+            "en": "A Mantra prototype revisits the basics of toon shading by mapping light intensity to a few discrete tones. The artist discusses rim light and highlights, experiments with curvature and camera-projected UVs, and draws outlines separately in SOPs to control the linework for each style."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122301.jpg",
+        "creationDate": "2026-12-23",
+        "author": {
+            "name": "@neuh",
+            "icon": "neuh.jpg",
+            "qiitaUrl": "https://qiita.com/neuh",
+            "twitterUrl": ""
+        },
+        "title": {
+            "ja": "Houdiniの「あのツールどこだっけ」をなくす：自作ツール集「SSE Toolkit」から11個紹介",
+            "en": "Finding the right Houdini tool with 11 examples from SSE Toolkit"
+        },
+        "articleUrl": "https://qiita.com/neuh/items/a8421ed6eecc029f1553",
+        "categories": "Houdini",
+        "tags": "Python HDA SideFXLabs Workflow",
+        "articleId": 2026122301,
+        "summary": {
+            "ja": "この記事では、作者がGitHubで公開したSSE Toolkitから、Houdiniでの繰り返し作業を減らす11個のツールを紹介します。Shift＋Tabで開くランチャーからツールを検索し、属性を作ったノードへ移動したり、変更後の名前を確認して一括で改名したりできます。Flipbookと一緒に設定の変更を記録する機能や、pscaleをスプライトで可視化するHDAも取り上げます。",
+            "en": "Eleven tools from SSE Toolkit streamline recurring Houdini tasks. A Shift+Tab launcher helps users find tools to trace an attribute to its source or preview a batch rename. Other examples log changed parameters alongside a flipbook and use sprites to visualize pscale."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122302.jpg",
+        "creationDate": "2026-12-23",
+        "author": {
+            "name": "@Borndigital_Yoshida",
+            "icon": "Borndigital_Yoshida.jpg",
+            "qiitaUrl": "https://qiita.com/Borndigital_Yoshida",
+            "twitterUrl": "https://x.com/hiromi_y2022",
+            "displayName": "吉田 ボーンデジタル"
+        },
+        "title": {
+            "ja": "[Houdini 22] Pyro COP2.0入門：Pyroレシピで煙と炎を作る",
+            "en": "Making smoke and flames with Pyro COP 2.0 recipes in Houdini 22"
+        },
+        "articleUrl": "https://note.com/borndigital_tech/n/nf2ffef26fddc",
+        "categories": "Houdini Apprentice",
+        "tags": "COP Pyro Simulation VDB",
+        "articleId": 2026122302,
+        "summary": {
+            "ja": "この記事では、Houdini 22のBillowy SmokeとFireのレシピを使い、Pyro COP 2.0で煙と炎を作る手順を紹介します。煙の発生源と解像度を設定し、Live Simulationで消散や浮力の効き方を確かめます。結果を2D画像にする方法に加え、COP Network SOPで密度や温度を3Dボリュームのまま取り出し、VDBに保存する方法も解説します。",
+            "en": "The Billowy Smoke and Fire recipes introduce Pyro COP 2.0 in Houdini 22. Readers set up the emitter and resolution, then test dissipation and buoyancy with Live Simulation. The guide covers both rasterizing a 2D image and bringing fields such as density and temperature into SOPs for VDB export."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122401.jpg",
+        "creationDate": "2026-12-24",
+        "author": {
+            "name": "@TF_siri",
+            "icon": "TF_siri-2026.jpg",
+            "qiitaUrl": "https://qiita.com/TF_siri",
+            "twitterUrl": "https://x.com/TF_siri",
+            "displayName": "furuya takumi"
+        },
+        "title": {
+            "ja": "VolumeRBD",
+            "en": "Breaking volumes into rigid bodies"
+        },
+        "articleUrl": "https://qiita.com/TF_siri/items/2f411170dbd49c3b85de",
+        "categories": "Houdini",
+        "tags": "Volume RBD Pyro SOP VDB",
+        "articleId": 2026122401,
+        "summary": {
+            "ja": "この記事では、爆発の煙を固体のように割り、破片ごとに動かす方法を紹介します。Pyroの最終フレームを固定してポリゴン化し、分割した各破片の形に合わせて元のボリュームを切り出します。破片の間で煙が引き伸ばされないよう、Point DeformとVolume Deformを組み合わせて個別にRBDの動きに追従させ、爆発から破壊へつなげます。",
+            "en": "An explosion breaks apart like a solid object. The author freezes the final Pyro frame, converts it to polygons and cuts the original volume to match each fractured piece. Point Deform and Volume Deform transfer RBD motion to the pieces individually so smoke does not stretch across gaps."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122402.jpg",
+        "creationDate": "2026-12-24",
+        "author": {
+            "name": "@jyouryuusui",
+            "icon": "jyouryuusui.jpg",
+            "qiitaUrl": "https://qiita.com/jyouryuusui",
+            "twitterUrl": "https://x.com/jyouryuusui"
+        },
+        "title": {
+            "ja": "ディニ子をAPEXでつくりたい",
+            "en": "Planning an APEX rig for Diniko"
+        },
+        "articleUrl": "https://qiita.com/jyouryuusui/items/52f6604a7b1b56f87984",
+        "categories": "Houdini Apprentice",
+        "tags": "SOP APEX Rigging AI",
+        "articleId": 2026122402,
+        "summary": {
+            "ja": "この記事では、ディニ子にAPEXリグを組み込む準備として、AIにSOPノードを組ませてキャラクターのモデリングを試した結果を紹介します。人が作業するときと同じノード構成でどこまで形を作れるかを試し、出力されたモデルを画像で示します。次の作業として、冬休みに手作業でモデルを仕上げてからリグを組む計画をつづっています。",
+            "en": "In preparation for an APEX rig, the author asks AI to model Diniko with the SOP nodes a human artist might use. An image shows where the attempt fell short. The author plans to finish the model by hand over the winter break before building the rig."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122501.jpg",
+        "creationDate": "2026-12-25",
+        "author": {
+            "name": "@procedural_design",
+            "icon": "procedural_design-2026.jpg",
+            "qiitaUrl": "https://qiita.com/procedural_design",
+            "twitterUrl": "https://x.com/a_saito",
+            "displayName": "AKIRA SAITO"
+        },
+        "title": {
+            "ja": "Procedural Geological Design With Houdini 褶曲した柱状節理をデザインに取り入れる",
+            "en": "Procedural geological design with folded columnar joints in Houdini"
+        },
+        "articleUrl": "https://note.com/proceduraldesign/n/n607eb4f3a771",
+        "categories": "Houdini",
+        "tags": "SOP VEX COP Copernicus Texture",
+        "articleId": 2026122501,
+        "summary": {
+            "ja": "この記事では、岩の柱が折り重なるように曲がった柱状節理をモチーフに、表面に沿って流れる稜線を作ります。Tangent Fieldで接線方向を求め、Guide Advectでカーブを生成します。Worleyノイズの発想を応用し、最寄りのカーブまでの距離に応じて表面を押し出す仕組みや、Copernicusでの質感作り、メカの外装への応用を紹介します。",
+            "en": "Folded columnar joints inspire ridges that flow over a surface. Tangent Field and Guide Advect generate the guiding curves. Adapting an idea from Worley noise, the artist displaces the mesh by distance to the nearest curve, builds textures in Copernicus and applies the pattern to mechanical panels."
+        }
+    },
+    {
+        "thumbnailUrl": "2026122502.jpg",
+        "creationDate": "2026-12-25",
+        "author": {
+            "name": "@jyouryuusui",
+            "icon": "jyouryuusui.jpg",
+            "qiitaUrl": "https://qiita.com/jyouryuusui",
+            "twitterUrl": "https://x.com/jyouryuusui"
+        },
+        "title": {
+            "ja": "Houdiniで3Dマンデルブロ-マンデルバルブ",
+            "en": "From the Mandelbrot set to the Mandelbulb in Houdini"
+        },
+        "articleUrl": "https://qiita.com/jyouryuusui/items/94272d7b6e204a9e98c5",
+        "categories": "Houdini Apprentice",
+        "tags": "CVEX Math VDB Karma GLSL",
+        "articleId": 2026122502,
+        "summary": {
+            "ja": "この記事では、マンデルバルブを出発点に、反復式の次数や空間の折り返しを変えて都市や回廊のような3Dフラクタルを探ります。CVEXで直接描画する方法、VDBに形を記録してレンダリングする方法、GLSLでGPUを使う方法を試します。細部を残す工夫や、奥行きなど8種類のAOVをOpenEXRに書き出す手順、動画の描画時間も紹介します。",
+            "en": "Changing powers and spatial folds in Mandelbulb iterations reveals city-like forms and corridors. The author explores direct CVEX rendering, storing shapes in VDBs and GPU previews with GLSL. Examples cover retaining fine detail, writing eight OpenEXR passes including camera depth and measuring animation render times."
         }
     }
   ]
